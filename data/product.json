@@ -1,71 +1,5 @@
 [
   {
-    "id": "fabric",
-    "titleCn": "各类面料",
-    "titleEn": "Shell Fabrics",
-    "descCn": "提供多种服装面料选择，适用于不同服装品类与工艺需求。",
-    "descEn": "Various garment fabrics for different apparel categories and processes.",
-    "cover": "images/product/fabric.jpg",
-    "products": [
-      "images/product/fabric-01.jpg",
-      "images/product/fabric-02.jpg",
-      "images/product/fabric-03.jpg",
-      "images/product/fabric-04.jpg",
-      "images/product/fabric-05.jpg",
-      "images/product/fabric-06.jpg",
-      "images/product/fabric-07.jpg",
-      "images/product/fabric-08.jpg",
-      "images/product/fabric-09.jpg",
-      "images/product/fabric-10.jpg",
-      "images/product/fabric-11.jpg",
-      "images/product/fabric-12.jpg"
-    ]
-  },
-  {
-    "id": "lining",
-    "titleCn": "里布",
-    "titleEn": "Lining Fabrics",
-    "descCn": "服装内衬配套材料，注重手感、垂感与穿着舒适度。",
-    "descEn": "Garment lining materials with good hand feel, drape and comfort.",
-    "cover": "images/product/lining.jpg",
-    "products": [
-      "images/product/lining-01.jpg",
-      "images/product/lining-02.jpg",
-      "images/product/lining-03.jpg",
-      "images/product/lining-04.jpg",
-      "images/product/lining-05.jpg",
-      "images/product/lining-06.jpg",
-      "images/product/lining-07.jpg",
-      "images/product/lining-08.jpg",
-      "images/product/lining-09.jpg",
-      "images/product/lining-10.jpg",
-      "images/product/lining-11.jpg",
-      "images/product/lining-12.jpg"
-    ]
-  },
-  {
-    "id": "interlining",
-    "titleCn": "衬布",
-    "titleEn": "Interlinings",
-    "descCn": "用于服装定型与支撑，帮助提升服装版型稳定性。",
-    "descEn": "Used for garment shaping and support to improve silhouette stability.",
-    "cover": "images/product/interlining.jpg",
-    "products": [
-      "images/product/interlining-01.jpg",
-      "images/product/interlining-02.jpg",
-      "images/product/interlining-03.jpg",
-      "images/product/interlining-04.jpg",
-      "images/product/interlining-05.jpg",
-      "images/product/interlining-06.jpg",
-      "images/product/interlining-07.jpg",
-      "images/product/interlining-08.jpg",
-      "images/product/interlining-09.jpg",
-      "images/product/interlining-10.jpg",
-      "images/product/interlining-11.jpg",
-      "images/product/interlining-12.jpg"
-    ]
-  },
-  {
     "id": "zipper",
     "titleCn": "拉链",
     "titleEn": "Zippers",
@@ -130,6 +64,72 @@
       "images/product/visor-11.jpg",
       "images/product/visor-12.jpg"
       
+    ]
+  },
+  {
+    "id": "fabric",
+    "titleCn": "各类面料",
+    "titleEn": "Shell Fabrics",
+    "descCn": "提供多种服装面料选择，适用于不同服装品类与工艺需求。",
+    "descEn": "Various garment fabrics for different apparel categories and processes.",
+    "cover": "images/product/fabric.jpg",
+    "products": [
+      "images/product/fabric-01.jpg",
+      "images/product/fabric-02.jpg",
+      "images/product/fabric-03.jpg",
+      "images/product/fabric-04.jpg",
+      "images/product/fabric-05.jpg",
+      "images/product/fabric-06.jpg",
+      "images/product/fabric-07.jpg",
+      "images/product/fabric-08.jpg",
+      "images/product/fabric-09.jpg",
+      "images/product/fabric-10.jpg",
+      "images/product/fabric-11.jpg",
+      "images/product/fabric-12.jpg"
+    ]
+  },
+  {
+    "id": "lining",
+    "titleCn": "里布",
+    "titleEn": "Lining Fabrics",
+    "descCn": "服装内衬配套材料，注重手感、垂感与穿着舒适度。",
+    "descEn": "Garment lining materials with good hand feel, drape and comfort.",
+    "cover": "images/product/lining.jpg",
+    "products": [
+      "images/product/lining-01.jpg",
+      "images/product/lining-02.jpg",
+      "images/product/lining-03.jpg",
+      "images/product/lining-04.jpg",
+      "images/product/lining-05.jpg",
+      "images/product/lining-06.jpg",
+      "images/product/lining-07.jpg",
+      "images/product/lining-08.jpg",
+      "images/product/lining-09.jpg",
+      "images/product/lining-10.jpg",
+      "images/product/lining-11.jpg",
+      "images/product/lining-12.jpg"
+    ]
+  },
+  {
+    "id": "interlining",
+    "titleCn": "衬布",
+    "titleEn": "Interlinings",
+    "descCn": "用于服装定型与支撑，帮助提升服装版型稳定性。",
+    "descEn": "Used for garment shaping and support to improve silhouette stability.",
+    "cover": "images/product/interlining.jpg",
+    "products": [
+      "images/product/interlining-01.jpg",
+      "images/product/interlining-02.jpg",
+      "images/product/interlining-03.jpg",
+      "images/product/interlining-04.jpg",
+      "images/product/interlining-05.jpg",
+      "images/product/interlining-06.jpg",
+      "images/product/interlining-07.jpg",
+      "images/product/interlining-08.jpg",
+      "images/product/interlining-09.jpg",
+      "images/product/interlining-10.jpg",
+      "images/product/interlining-11.jpg",
+      "images/product/interlining-12.jpg"
     ]
   }
 ]
